@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tab">
+         <button onclick="openOnglet(event, 'home')"
+         id="tablinks">home</button>
+         <button onclick="openOnglet(event, 'contact')"
+          id="tablinks">contact</button>
+         <button onclick="openOnglet(event, 'reservation')"
+          id="tablinks">reservation</button>
+         <button onclick="openOnglet(event, 'boutique')"
+         id="tablinks">boutique</button>
+    </div>
+
+    <div class="tabcontent" id="home">
+        <h3>home</h3>
+        <p>bienvenue sur la page home</p>
+        <div class="picture">
+            <img src="img1.jpg">
+        </div>
+    </div>    
+    <div class="tabcontent" id="contact">
+        <h3>contact</h3>
+        <p>bienvenue sur la page contact</p>
+        <div class="picture">
+            <img src="img2.jpg">
+        </div>
+    </div>
+
+    <div class="tabcontent" id="reservation">
+        <h3>reservation</h3>
+        <p>bienvenue sur la page reservation</p>
+        <div class="picture">
+            <img src="img3.jpg">
+        </div>
+    </div>
+
+    <div class="tabcontent" id="boutique">
+        <h3>boutique</h3>
+        <p>bienvenue sur la page boutique</p>
+        <div class="picture">
+            <img src="img4.jpg">
+        </div>
+    </div>
+        
+    <script src="main.js"></script>
+</body>
+</html>
